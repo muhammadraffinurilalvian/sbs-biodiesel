@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+  <title>Lab Biodiesel — Game Edukasi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ START SCREEN ============ -->
+  <div id="startScreen">
+    <div class="startBox">
+      <div class="logo">🧪</div>
+      <h1>LAB BIODIESEL</h1>
+      <p class="subtitle">Simulasi Pembuatan Biodiesel</p>
+      <p class="tagline">dari Minyak Jelantah</p>
+      <div class="inputGroup">
+        <label for="nameInput">Masukkan namamu, Ilmuwan:</label>
+        <input id="nameInput" type="text" maxlength="20"
+               placeholder="Nama kamu..." autocomplete="off" spellcheck="false">
+      </div>
+      <button id="startBtn">▶ MULAI</button>
+      <p class="hint-small">8 langkah · 8 kuis · hati-hati ledakan!</p>
+    </div>
+  </div>
+
+  <!-- ============ GAME ============ -->
+  <div id="game">
+    <div class="hud">
+      <span id="hudTitle">Langkah 1 dari 8</span>
+      <span id="livesDisplay">❤️❤️❤️</span>
+      <span id="scoreDisplay">⭐ 0</span>
+      <div id="dots"></div>
+      <button id="soundBtn" title="Suara ON/OFF">🔊</button>
+    </div>
+
+    <canvas id="c"></canvas>
+
+    <div class="panel">
+      <div id="stepTitle"></div>
+      <div id="stepDesc"></div>
+      <div id="controls"></div>
+      <div id="msg"></div>
+    </div>
+  </div>
+
+  <!-- ============ QUIZ / KALKULASI ============ -->
+  <div id="quiz" class="hidden">
+    <div class="quizBox" id="quizBox">
+      <div class="calcTimer hidden" id="calcTimer">
+        <div class="calcTimerFill" id="calcTimerFill"></div>
+        <span class="calcTimerLabel" id="calcTimerLabel">60.0s</span>
+      </div>
+      <div class="quizHead" id="quizHead">❓ PERTANYAAN</div>
+      <div id="quizQ"></div>
+      <div id="quizOpts"></div>
+      <div id="quizFeedback"></div>
+      <button id="quizNext" class="hidden">LANJUT ➜</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
